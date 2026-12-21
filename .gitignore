@@ -1,0 +1,6 @@
+.env
+logs/
+__pycache__/
+*.pyc
+raw_merged.csv
+cleaned_flights.csv
