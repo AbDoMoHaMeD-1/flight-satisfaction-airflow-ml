@@ -1,5 +1,5 @@
-from datetime import datetime, timedelta
 from airflow.sdk import DAG, task
+from datetime import datetime, timedelta
 
 default_args = {
     "owner": "airflow",
